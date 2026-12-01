@@ -17,10 +17,12 @@ pwsh/
 │   ├── aliases_and_functions.ps1 # 别名与工具函数
 │   ├── coreutils.ps1             # coreutils 命令查询与冲突 Alias 覆盖
 │   ├── nvim.ps1                  # Neovim 别名 & submodule 配置加载
+│   ├── mise.ps1                  # mise 配置目录指向 submodule/mise + activate
 │   └── config.ps1                # zoxide 初始化
 └── submodule/
     ├── starship/                 # starship 主题 toml（5 套）← ShellCfgSubmodule@starship
     ├── nvim/                     # Neovim 配置（init.lua 优先）← ShellCfgSubmodule@nvim
+    ├── mise/                     # mise 共享清单（mise.toml）+ 私有层（config.local.toml，gitignore）← ShellCfgSubmodule@mise
     └── git/                      # git alias & color 配置（config）← ShellCfgSubmodule@git
 ```
 

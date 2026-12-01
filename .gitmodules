@@ -34,3 +34,9 @@
 	branch = lsp
 	shallow = true
 	update = rebase
+[submodule "submodule/mise"]
+	path = submodule/mise
+	url = git@github.com:flcker/ShellCfgSubmodule.git
+	branch = mise
+	shallow = true
+	update = rebase
